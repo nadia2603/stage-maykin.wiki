@@ -372,7 +372,7 @@ Je kan immer gebruiken om herhalende code te verminderen.
 
 Goede structurering van de state kan het verschil maken tussen een component dat prettig is om aan te passen en te debuggen.
 
-**voorbeeld: **
+**voorbeeld:**
 van
 `const [firstName, setFirstName] = useState('’);`
 `const [lastName, setLastName] = useState('’);`
@@ -563,7 +563,7 @@ Voorbeeld
   `return <h1>Welcome to the chat!</h1>;`
 `}`
 
-**Waarneer geen effecten **
+**Waarneer geen effecten**
 - Je hebt geen effecten nodig om gegevens te transformeren voor weergave. 
 - Je hebt geen Effects nodig om gebruikersgebeurtenissen af ​​te handelen.
 
