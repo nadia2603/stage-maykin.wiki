@@ -568,3 +568,21 @@ Voorbeeld
 - Je hebt geen Effects nodig om gebruikersgebeurtenissen af ​​te handelen.
 
 Effecten hebben een andere levenscyclus dan componenten. Componenten kunnen worden gemount, bijgewerkt of gedemonteerd. Een effect kan slechts twee dingen doen: iets synchroniseren en later de synchronisatie stoppen. Deze cyclus kan zich meerdere keren herhalen als je effect afhankelijk is van props en state die in de loop van de tijd veranderen. 
+
+
+
+De use word hier gebruikt omdat in de /icons.svg meerdere iconen staan en met een specifieke id kan je het icon pakken die je wilt. Dan kopieert die het naar de plek waar je het neerzet. 
+
+
+`` <li>``
+     ``<a href="https://github.com/vitejs/vite" target="_blank">``
+        ``<svg``
+          ``className="button-icon"``
+          ``role="presentation"``
+          ``aria-hidden="true"``
+           ``>``
+         ``<use href="/icons.svg#github-icon"></use>``
+       ``</svg>``
+          ``GitHub``
+     ``</a>``
+ ``</li>  ``
