@@ -1,5 +1,7 @@
 # React 
 
+<img src="https://github.com/user-attachments/assets/c9e59f37-04c0-4fb9-bc3d-6f7f8cceacb6" alt="" height="400" width="600">
+
 ## componenten maken en nesten 
 
 `function MyButton() {`
