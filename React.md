@@ -1,6 +1,13 @@
 # React 
 
-<img src="https://github.com/user-attachments/assets/c9e59f37-04c0-4fb9-bc3d-6f7f8cceacb6" alt="" height="400" width="600">
+## Render tree
+<img src="https://github.com/user-attachments/assets/40c7acd2-ece0-4595-904e-1480e4139162" alt="" height="300" width="700"> <br>
+Componenten bovenaan de boomstructuur worden beschouwd als top-level componenten. Componenten zonder subcomponenten zijn leaf componenten. 
+
+## Moduleafhanklijkheidsstructuur
+<img src="https://github.com/user-attachments/assets/07ff5e26-08c8-40d3-b146-419ff1cfe2b5" alt="" height="300" width="700"> <br>
+afhanklijkheidsstructuur word vaak gebruikt door buildtools om alle relevante Javascript-code te bundelen, zodat de clientdeze kan downloaden en weergeven. Grote bundelgrootte kan de gebruikerservaring van React-apps negatief beïnvloeden. 
+
 
 ## componenten maken en nesten 
 
@@ -21,6 +28,7 @@
   `);`
 `}`
 
+<img src="https://github.com/user-attachments/assets/c9e59f37-04c0-4fb9-bc3d-6f7f8cceacb6" alt="" height="400" width="600">
 
 JSX is strenger dan HTML. Je moet tags zoals `<a> `sluiten `<br />`. Je component mag ook geen meerdere  JSX-tags retourneren. Je moet ze in een gedeelde Parent-tag plaatsen, zoals een `<div>` `<div>……</div>` of een lege `<>...</>`
 
