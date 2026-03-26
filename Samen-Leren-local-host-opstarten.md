@@ -9,3 +9,5 @@
 5. - **(env) nadiamaykinmedia@MacBook-Pro-van-Nadia src** _<- zo staat het dan_
 6. - **python manage.py runserver** _<- om de local host te starten_
 7. - **http://......**_<- local host_
+
+Om te kijken welke veranderingen je maakt moet je in een andere terminal npm run watch zetten 
