@@ -16,7 +16,7 @@ andere code
 ```
 8. git add naam van het bestand -> git add src/samen_leren/scss/components/utils/_typography.scss
 9. Alles conflicten opgelost dan git rebase --continue 
-10. Vim je zit al in insert modus (i) je hoeft niks aan te passen. Klik op ecs en dan :wq 
+10. Vim je zit al in insert modus (i) je hoeft niks aan te passen. Klik op esc en dan :wq 
 11. git push --force-with-lease
 12. git brach om te kijken op welke brach je zit
 13. git checkout dev kan ook main zijn ligt eraan waar je de pull request heen mergt
