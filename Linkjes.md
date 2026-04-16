@@ -16,3 +16,6 @@ Bem
 gitmoji
 - https://gitmoji.dev/
 
+aria 
+- https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes 
+
