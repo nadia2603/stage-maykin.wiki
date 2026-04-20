@@ -345,6 +345,7 @@ Header { position: fixed, top: 0, with: 100%}
 ### Calvin Roberson - Visualize your leadership
 
 Overflowing leadership (overflowing.app) <br>
+<br>
 <img width="400" height="500" alt="shared image (28)" src="https://github.com/user-attachments/assets/d718e199-572c-46ef-8af6-26d93b1caaf6" />
 
 Ga iets anders proberen (leer je van, nieuwe kennis) <br>
