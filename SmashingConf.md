@@ -296,9 +296,50 @@ Mobile met data en design is lastig <br>
 
 ### Kevin Powell - Smart layout patterns with modern css
 
+[piccalil.li (blog)](https://piccalil.li/blog/)
+
+**Nieuwe CSS**
+<img width="400" height="500" alt="shared image (25)" src="https://github.com/user-attachments/assets/ca3011ea-a9e0-4df9-9646-1ba3274e6dec" />
+
+**@container**
+- Je moet altijd container-type: inline-size gebruiken op een element die de container moet zijn anders werkt de container querie niet. 
+- het is slimmer dan media querie
+- als je html met font-size gebruikt met rem moet je container gebruiken anders gaat je layout kapot. 
+- Je kan ook calc gebruiken = @container (width > calc(200px * 3+2rem)) {
+
+**Querie**
+- width > is hetzelfde als min-width 
+- width < is hetzelfde als max-width 
+
+**@container**
+Je kan ook calc gebruiken 
+- @container (width > calc(200px * 3+2rem)) {
+
+**@container-style**
+- heeft veel applications
+- kan met variable 
+
+**@container scroll-state()**
+- container-type: scroll-state 
+- Scrollable (inline)
+- Snapped (inline)
+- Stuck:top
+
+```css
+@container root scroll-state (scrolled:bottom)
+
+translate: 0 -100%
+
+Header { position: fixed, top: 0, with: 100%}
+```
+
+- container width vw 
+- vi met container kan je met classes gebruiken 
+- cqi met container (inline-size)
+<img width="400" height="500" alt="shared image (24)" src="https://github.com/user-attachments/assets/13c2616e-c428-4d74-b450-fcfba336fff5" />
+<img width="400" height="500" alt="shared image (26)" src="https://github.com/user-attachments/assets/92ee7e7b-598a-4d50-8b67-d27913a22c39" />
 
 
+----------------------------------
 
-
-
-
+Calvin Roberson - Visualize your leadership
