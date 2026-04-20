@@ -83,6 +83,7 @@ Screenreader before content = content for heaven is beter om erbij /Menu te zett
 
 <img width="500" height="700" alt="shared image (10)" src="https://github.com/user-attachments/assets/b678fe38-b7df-4b52-8e4e-57984045877d" />
 
+----------------------------------
 
 ### Nick Dilallo
 **Ux writing for ai interfaces**
@@ -120,6 +121,7 @@ Ai powerful vs Writer thoughtful <br>
 - True
 - Kind
 
+----------------------------------
  
 ### Chris Kolb 
 **Complex design for stupid People **
