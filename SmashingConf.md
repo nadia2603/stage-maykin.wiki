@@ -124,7 +124,7 @@ Ai powerful vs Writer thoughtful <br>
 ----------------------------------
  
 ### Chris Kolb 
-**Complex design for stupid People **
+**Complex design for stupid People**
 
 Human focus is belangrijk <br>
 Complexity is overal <br>
@@ -196,5 +196,25 @@ Talk to isers (re)iterate <br>
 <img width="500" height="700" alt="shared image (14)" src="https://github.com/user-attachments/assets/d5ffbd79-f241-4a1c-8eaa-f8dc68345f2c" />
 
 
-
 ## Day 2
+
+### Mysterie speaker (Dina Amin)
+**Noting wasted** <br>
+<br>
+Instagram dina.a.amin
+
+Making by breaking <br>
+Maakt stopmotion met kapotte spullen <br>
+
+- Er is altijd een idee 
+- Tools maak je niet Creatiever 
+- 30 kleine projecten is beter dan 1 grote
+- Projects Onder Een theme is meer powerful
+- Limitatief are essential
+<img width="500" height="700" alt="shared image (16)" src="https://github.com/user-attachments/assets/2114aea7-e681-4132-b117-54eba0a51a1c" />
+
+----------------------------------
+
+
+
+
