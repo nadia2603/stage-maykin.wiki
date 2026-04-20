@@ -10,32 +10,32 @@ Als een sticky/fixed element op je website hebt en je zoomt in dat blijven die v
 - Outerwidth 
 - Outerheight 
 
-Aria 
+**Aria** 
 - Aria-haspopup is voor menu niet voor nav 
 
 
-Menu 
+**Menu** 
 - Should manage focus 
 - Similar to a Menu on a desktop application 
 
 
-Je kan beter dit gebruiken 
+**Je kan beter dit gebruiken**
 - Aria-expanded
 - Popover
 
 
-Popover met div
+**Popover met div**
 - role group 
 - form logica collection
 
 
-Popover met dialog 
+**Popover met dialog** 
 - id is genoeg geen role 
 - Popover is goed voor tablet en screenreaders
 - Expanded True zit er standaard in 
 
 
- Svg 
+**Svg**
 - Als je svg er meteen in zet dat heeft die een role image 
 - Aria-hidden True zetten
 - wel laten zien aria label met role of titel niet met role
@@ -45,7 +45,7 @@ Popover met dialog
 - Als de heading in de button zet dan word het gewoon tekst maar als je de button in de heading zet dat is de heading een heading  
 
 
-Geolocation 
+**Geolocation**
 - Styling ervan 
 - Lijkt op een button 
 - Word-spacing kan niet verder dan 16px
@@ -53,13 +53,13 @@ Geolocation
 - Background kleur veranderen werkt niet meer kan niet klikken 
 - font-size 48px is max anders werkt het niet meer 
 
-Scaling
+**Scaling**
 - font-size 30 
 - mobile werk anders systeem is groot maar de website niet 
 - name = text-scale nu nog voor Chrome canari
 
 
-tabs 
+**tabs** 
 - Je moet de pijltjes gebruiken om te navigeren js
 - focusgroup tablet nomary is zonder js 
 - role tablist word automatische gezet
@@ -67,7 +67,7 @@ tabs
 
 
 
-Sfnsp
+**Sfnsp**
 - document.activeElement
 - Is handig om te debuggen 
 - Anctorlink focus verdwijnt niet 
@@ -84,9 +84,44 @@ Screenreader before content = content for heaven is beter om erbij /Menu te zett
 <img width="500" height="700" alt="shared image (10)" src="https://github.com/user-attachments/assets/b678fe38-b7df-4b52-8e4e-57984045877d" />
 
 
+### Nick Dilallo
+**Ux writing for ai interfaces**
 
+Ai is Powerful = usable 
 
+**Ai en mensen**
+- Ai kan helpen met voorbeelden Writer kan besluiten en kiezen hoeveel er staat 
 
+**Ai interfaces vs Writer context**
+- Writer weet meer wat ze nodig hebben op het moment Ai is het lastig om te weten wat je nu nodig heb 
+ 
+**Ai personalized vs Writer personal**
+- Persoonlijk is betrouwbaarder 
+- Recommended is niet altijd helpful
+- Ai is niet beter dat ze je al kennen het is fijn om ook iets nieuws te zien 
+
+**Ai digitale world vs Writer real world**
+- Writer kijkt naar wat die ervaart en wat je er over voelt. Ai doet dat niet 
+
+**Ai acting human vs Writer being human**
+- Is niet de tekst maar hoe het geschreven is 
+- Persoon is persoonlijker helpt meer 
+- Ai is makkelijk 
+
+Ai powerful vs Writer thoughtful <br>
+
+**Ai**
+- Simple
+- Clearing
+- Concise 
+
+**Human**
+- Honest
+- True
+- Kind
+
+ 
+ 
 
 
 
