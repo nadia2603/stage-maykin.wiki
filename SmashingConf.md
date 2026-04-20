@@ -342,4 +342,30 @@ Header { position: fixed, top: 0, with: 100%}
 
 ----------------------------------
 
-Calvin Roberson - Visualize your leadership
+### Calvin Roberson - Visualize your leadership
+
+Overflowing leadership (overflowing.app) <br>
+<img width="400" height="500" alt="shared image (28)" src="https://github.com/user-attachments/assets/d718e199-572c-46ef-8af6-26d93b1caaf6" />
+
+Ga iets anders proberen (leer je van, nieuwe kennis) <br>
+
+- goals 
+- aspriations
+- hoe je kan helpen 
+- plan 
+﻿
+**Leadership**
+- insight 
+- Influence
+- Intergrity
+
+**Leadership**
+- trust 
+- Power
+- Knowlege 
+
+kijk wie een goede leider is en die jou helpt
+
+<img width="400" height="322" alt="shared image (29)" src="https://github.com/user-attachments/assets/ab661bf7-06cd-47e1-a41c-585a915efbc0" />
+
+
