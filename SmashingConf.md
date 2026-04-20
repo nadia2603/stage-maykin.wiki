@@ -255,8 +255,8 @@ Hoe het gemaakt word en welke keuzes gemaakt worden
 Ik ben naar die van Dina Amin en Nadieh Bremer gegaan. <br>
 Ze lieten schetsen zien en hoe ze op een idee zijn gekomen. <br>
 Voorbeeld is gemaakt met html, css en js vooral js. <br>
-<img width="500" height="700" alt="shared image (21)" src="https://github.com/user-attachments/assets/7e36a221-58da-45d1-81a9-681d848f9f03" />
-<img width="500" height="600" alt="shared image (22)" src="https://github.com/user-attachments/assets/8f3fa912-39ee-452f-88fd-f1b322620283" />
+<img width="400" height="500" alt="shared image (21)" src="https://github.com/user-attachments/assets/7e36a221-58da-45d1-81a9-681d848f9f03" />
+<img width="400" height="500" alt="shared image (22)" src="https://github.com/user-attachments/assets/8f3fa912-39ee-452f-88fd-f1b322620283" />
 
 ----------------------------------
 
