@@ -121,8 +121,77 @@ Ai powerful vs Writer thoughtful <br>
 - Kind
 
  
- 
+### Chris Kolb 
+**Complex design for stupid People **
 
+Human focus is belangrijk <br>
+Complexity is overal <br>
+Het wordt niet volledig begrepen en verandert voortdurend
+
+**Voorbeeld:** <br>
+Aantal mensen → Aantal connecties <br>
+2 → 1  <br>
+3 → 4  <br>
+6 → 57 <br>
+<br>
+Word steeds ingewikkelder <br>
+
+**Addition**
+- Bedrijf complex 
+- Ze doen de complexiteit niet weg 
+
+**Emergence**
+- Zoeken short cuts
+<br>
+
+Kan gebeuren dat niemand het meer weet 
+<br>
+
+**Why**
+- Why? Is powerful 
+- Is eng 
+- Embrance stupiditeit 
+- Embrance Naivety
+- Maar je leert van fouten 
+- Ask why a lot 
+- Waarom doe ik dit 
+<img width="600" height="400" alt="shared image (15)" src="https://github.com/user-attachments/assets/2a81fdab-4ae8-4f23-958a-b42a524471ca" />
+
+https://github.com/user-attachments/assets/6bb8ce35-6782-43d5-8006-f01738090ddf
+
+
+**Real world**
+- Complexy breaks down 
+- Is lastig om daar te komen 
+
+**Feed your intuition**
+- Feel het 
+- Get to now People 
+- What if...?
+
+<br> 
+
+Be bold <br>
+How simple <br>
+Ga zo ver als je kan <br>
+How kind it is <br>
+Be wrong 
+- Je moet fout zitten en wees niet bang om fouten te maken <br>
+
+Change your minds but also change there mind <br>
+When in doubt, try for beauty. <br>
+Vorm en functie is hetzelfde (spoon)<br>
+Je weet niet als je design of het goed is maar je kan intuïtie kan goed zijn <br>
+<br>
+<br>
+
+Build it <br>
+As soon, simple and supple as possible <br>
+Fast first, good later <br>
+Talk to isers (re)iterate <br>
+
+<img width="500" height="700" alt="shared image (12)" src="https://github.com/user-attachments/assets/bb90156c-5f54-4010-bae8-edfe89d1b8e1" />
+<img width="500" height="700" alt="shared image (14)" src="https://github.com/user-attachments/assets/d5ffbd79-f241-4a1c-8eaa-f8dc68345f2c" />
 
 
 
