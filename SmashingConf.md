@@ -265,6 +265,9 @@ Voorbeeld is gemaakt met html, css en js vooral js. <br>
 [visualcinnamon.com](https://www.visualcinnamon.com/)<br>
 google trends om data dit vinden <br>
 data csv <br>
+<img width="579" height="187" alt="shared image (23)" src="https://github.com/user-attachments/assets/043879ea-815f-44f4-8fa5-45d81645ff0b" />
+
+
 
 **Idee en maken**
 - schetsen 
@@ -288,6 +291,10 @@ Meerdere items `<canvas>` <br>
 Soms blijf je ergens in zitten (rabbit hole) <br>
 Mobile met data en design is lastig <br>
 
+
+----------------------------------
+
+### Kevin Powell - Smart layout patterns with modern css
 
 
 
