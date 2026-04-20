@@ -62,7 +62,7 @@ Als een sticky/fixed element op je website hebt en je zoomt in dat blijven die v
 - Je moet de pijltjes gebruiken om te navigeren js
 - focusgroup tablet nomary is zonder js 
 - role tablist word automatische gezet
-<img width="500" height="700" alt="shared image (7)" src="https://github.com/user-attachments/assets/9715b76f-7e9d-43d5-aa77-b13ac1e77ce9" />
+<img width="400" height="500" alt="shared image (7)" src="https://github.com/user-attachments/assets/9715b76f-7e9d-43d5-aa77-b13ac1e77ce9" />
 
 
 
@@ -71,7 +71,7 @@ Als een sticky/fixed element op je website hebt en je zoomt in dat blijven die v
 - Is handig om te debuggen 
 - Anctorlink focus verdwijnt niet 
 - Werkt niet overal
-<img width="500" height="700" alt="shared image (9)" src="https://github.com/user-attachments/assets/7aab6f29-6426-49d4-8726-cd0c0935167f" />
+<img width="300" height="400" alt="shared image (9)" src="https://github.com/user-attachments/assets/7aab6f29-6426-49d4-8726-cd0c0935167f" />
 
 
  
@@ -80,7 +80,7 @@ Goed kijken naar design <br>
 Apca is niet officieel kijk ook naar andere is voor testen <br> 
 Screenreader before content = content for heaven is beter om erbij /Menu te zetten 
 
-<img width="500" height="700" alt="shared image (10)" src="https://github.com/user-attachments/assets/b678fe38-b7df-4b52-8e4e-57984045877d" />
+<img width="400" height="500" alt="shared image (10)" src="https://github.com/user-attachments/assets/b678fe38-b7df-4b52-8e4e-57984045877d" />
 
 ----------------------------------
 
@@ -154,7 +154,7 @@ Kan gebeuren dat niemand het meer weet
 - Maar je leert van fouten 
 - Ask why a lot 
 - Waarom doe ik dit 
-<img width="600" height="400" alt="shared image (15)" src="https://github.com/user-attachments/assets/2a81fdab-4ae8-4f23-958a-b42a524471ca" />
+<img width="500" height="300" alt="shared image (15)" src="https://github.com/user-attachments/assets/2a81fdab-4ae8-4f23-958a-b42a524471ca" />
 
 https://github.com/user-attachments/assets/6bb8ce35-6782-43d5-8006-f01738090ddf
 
@@ -189,8 +189,8 @@ As soon, simple and supple as possible <br>
 Fast first, good later <br>
 Talk to isers (re)iterate <br>
 
-<img width="500" height="700" alt="shared image (12)" src="https://github.com/user-attachments/assets/bb90156c-5f54-4010-bae8-edfe89d1b8e1" />
-<img width="500" height="700" alt="shared image (14)" src="https://github.com/user-attachments/assets/d5ffbd79-f241-4a1c-8eaa-f8dc68345f2c" />
+<img width="400" height="500" alt="shared image (12)" src="https://github.com/user-attachments/assets/bb90156c-5f54-4010-bae8-edfe89d1b8e1" />
+<img width="400" height="500" alt="shared image (14)" src="https://github.com/user-attachments/assets/d5ffbd79-f241-4a1c-8eaa-f8dc68345f2c" />
 
 
 ## Day 2
@@ -206,7 +206,7 @@ Maakt stopmotion met kapotte spullen <br>
 - 30 kleine projecten is beter dan 1 grote
 - Projects Onder Een theme is meer powerful
 - Limitatief are essential
-<img width="500" height="700" alt="shared image (16)" src="https://github.com/user-attachments/assets/2114aea7-e681-4132-b117-54eba0a51a1c" />
+<img width="400" height="500" alt="shared image (16)" src="https://github.com/user-attachments/assets/2114aea7-e681-4132-b117-54eba0a51a1c" />
 
 ----------------------------------
 
@@ -244,10 +244,10 @@ ADR = assistent <br>
 <br>
 Hoe het gemaakt word en welke keuzes gemaakt worden 
 
-<img width="500" height="700" alt="shared image (19)" src="https://github.com/user-attachments/assets/11a359d2-c73c-4c7a-a8ce-980a13b2e48b" />
-<img width="500" height="700" alt="shared image (18)" src="https://github.com/user-attachments/assets/ad3bbeee-4c31-4cfa-8302-649877dc8449" />
-<img width="500" height="700" alt="shared image (17)" src="https://github.com/user-attachments/assets/3052a22d-c795-4c63-9cfb-e4ec1c4df535" />
-<img width="500" height="700" alt="shared image (20)" src="https://github.com/user-attachments/assets/1dd7f716-4c0a-4394-8245-f9f957512768" />
+<img width="400" height="500" alt="shared image (19)" src="https://github.com/user-attachments/assets/11a359d2-c73c-4c7a-a8ce-980a13b2e48b" />
+<img width="400" height="500" alt="shared image (18)" src="https://github.com/user-attachments/assets/ad3bbeee-4c31-4cfa-8302-649877dc8449" />
+<img width="400" height="500" alt="shared image (17)" src="https://github.com/user-attachments/assets/3052a22d-c795-4c63-9cfb-e4ec1c4df535" />
+<img width="400" height="500" alt="shared image (20)" src="https://github.com/user-attachments/assets/1dd7f716-4c0a-4394-8245-f9f957512768" />
 
 ----------------------------------
 
