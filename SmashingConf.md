@@ -260,5 +260,38 @@ Voorbeeld is gemaakt met html, css en js vooral js. <br>
 
 ----------------------------------
 
+### Nadieh Bremer - effictive & beautiful data visualization 
+
+[visualcinnamon.com](https://www.visualcinnamon.com/)<br>
+google trends om data dit vinden <br>
+data csv <br>
+
+**Idee en maken**
+- schetsen 
+- pinterest 
+- uitproberen  
+<br>
+
+- schetsen vrijheid mogelijk om alles te maken 
+- metaphors gebruiken 
+- [Tayasui sketches](https://www.tayasui.com/sketches/) om beter te schetsen 
+- screenshots is handig in het proces om terug te kijken of iets terug beter is 
+
+[d3.js](https://d3js.org/)<br>
+- d3 kan handle data later 
+- mouseover is hover <- mouseout 
+- understand d3
+
+
+
+Meerdere items `<canvas>` <br>
+Soms blijf je ergens in zitten (rabbit hole) <br>
+Mobile met data en design is lastig <br>
+
+
+
+
+
+
 
 
