@@ -1,7 +1,6 @@
 # SmashingConf Amsterdam 14–15 april 2026 
 ## Day 1 
-### Manual matuzović 
-**19.5 things you dienst know abput accessibility in html and css**
+### Manual matuzović - 19.5 things you dienst know abput accessibility in html and css
 
 
 Als een sticky/fixed element op je website hebt en je zoomt in dat blijven die vastzitten en gaan dan over je hele scherm staan.<br> Je kan het oplossen met:
@@ -85,8 +84,7 @@ Screenreader before content = content for heaven is beter om erbij /Menu te zett
 
 ----------------------------------
 
-### Nick Dilallo
-**Ux writing for ai interfaces**
+### Nick Dilallo - Ux writing for ai interfaces
 
 Ai is Powerful = usable 
 
@@ -123,8 +121,7 @@ Ai powerful vs Writer thoughtful <br>
 
 ----------------------------------
  
-### Chris Kolb 
-**Complex design for stupid People**
+### Chris Kolb - Complex design for stupid People
 
 Human focus is belangrijk <br>
 Complexity is overal <br>
@@ -198,10 +195,8 @@ Talk to isers (re)iterate <br>
 
 ## Day 2
 
-### Mysterie speaker (Dina Amin)
-**Noting wasted** <br>
-<br>
-Instagram dina.a.amin
+### Mysterie speaker (Dina Amin) - Noting wasted
+Instagram dina.a.amin <br>
 
 Making by breaking <br>
 Maakt stopmotion met kapotte spullen <br>
@@ -215,6 +210,55 @@ Maakt stopmotion met kapotte spullen <br>
 
 ----------------------------------
 
+### Nathan Curtis - Components as data for human and machines
+
+Handdoff is een beslissing modus<br>
+
+**Origin of truth**
+- en wat is het morgen 
+
+Specs plugin heeft weaknesses
+
+design.md 
+- Compact
+- Intentional
+- Empircal
+- Complete
+- Precies 
+
+Design system <br>
+Design tokens <br>
+
+- Good design system ship
+- Better design system change 
+- Best design system flow change though an ecosystem that's predictable, performant and error-free
+
+**Specs**
+- Sepcs plugin -> UI for human to generate it in Figma 
+- Specs cli -> commands for humans, Ai and pipelines
+- Specs From figma -> the engine to generate specs form Figma 
+- Speca Schema -> how component data is organized
+
+Anova ai figma <br>
+ADR = assistent <br>
+<br>
+Hoe het gemaakt word en welke keuzes gemaakt worden 
+
+<img width="500" height="700" alt="shared image (19)" src="https://github.com/user-attachments/assets/11a359d2-c73c-4c7a-a8ce-980a13b2e48b" />
+<img width="500" height="700" alt="shared image (18)" src="https://github.com/user-attachments/assets/ad3bbeee-4c31-4cfa-8302-649877dc8449" />
+<img width="500" height="700" alt="shared image (17)" src="https://github.com/user-attachments/assets/3052a22d-c795-4c63-9cfb-e4ec1c4df535" />
+<img width="500" height="700" alt="shared image (20)" src="https://github.com/user-attachments/assets/1dd7f716-4c0a-4394-8245-f9f957512768" />
+
+----------------------------------
+
+### Unplugged sessions
+Ik ben naar die van Dina Amin en Nadieh Bremer gegaan. <br>
+Ze lieten schetsen zien en hoe ze op een idee zijn gekomen. <br>
+Voorbeeld is gemaakt met html, css en js vooral js. <br>
+<img width="500" height="700" alt="shared image (21)" src="https://github.com/user-attachments/assets/7e36a221-58da-45d1-81a9-681d848f9f03" />
+<img width="500" height="600" alt="shared image (22)" src="https://github.com/user-attachments/assets/8f3fa912-39ee-452f-88fd-f1b322620283" />
+
+----------------------------------
 
 
 
