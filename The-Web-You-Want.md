@@ -25,15 +25,21 @@ De digitale stad: eerste publieke social media platform nu unesco world heritage
 - regulation is de key 
 - innavation needs renavation 
 - what are my values 
+<img width="516" height="344" alt="shared image (33)" src="https://github.com/user-attachments/assets/f27155c2-dcf3-41d8-821b-d53f401ea754" />
+
 
 **Public valuees**
 - public stack 
 - private stack 
 - state stack 
+<img width="571" height="399" alt="shared image (31)" src="https://github.com/user-attachments/assets/c2b4af1a-63c9-497c-b132-f13c5fae7ea6" />
+
 
 **translaled in requierements** 
 - no 
 - yes 
+<img width="551" height="330" alt="shared image (32)" src="https://github.com/user-attachments/assets/38d01f80-18d2-4db0-afd7-7427e5f70ec1" />
+
 <br>
 veranderen is moeilijk 
 Probeer over te stappen van grote tech bedrijven <br>
@@ -49,11 +55,15 @@ Probeer over te stappen van grote tech bedrijven <br>
 - Centralised
 - Decentralised
 - Federated 
+<img width="551" height="351" alt="shared image (30)" src="https://github.com/user-attachments/assets/3887f16f-af67-481a-94dd-1ba878960036" />
 
 
 **hypertext**
 - feeds
 - trails 
+
+**fediverse/ activity pub**  
+<img width="511" height="335" alt="shared image (34)" src="https://github.com/user-attachments/assets/f89800a8-25db-44bd-92df-07e57d94af5d" />
 
 
 **startingpoint**
