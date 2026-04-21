@@ -137,4 +137,25 @@ belongs to corporations - moet anders autoritme tijdlijn
 ----------------------
 
 ## Sanne Peters - A kinder and gentler web
+
+- the web is everywhere 
+
+- the web is sometimes forced on you 
+
+- using the web should be optional 
+
+- the web should be easy, safe and pleasant
+
+- learn about other people’s experience 
+
+- expand your world view 
+
+- find something you want to care about and want to change
+
+- realize you can’t do things on your own 
+
  
+----------------------
+
+## Justus Sturkenboom - close reading four seemingly simple words 
+
