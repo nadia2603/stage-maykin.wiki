@@ -85,3 +85,56 @@ Probeer over te stappen van grote tech bedrijven <br>
 ----------------------
 
 ## Hidde de Vries - Five essential ingredients of a web that serves us all
+
+<img width="589" height="349" alt="shared image (35)" src="https://github.com/user-attachments/assets/783726a2-dc83-4df6-b1f2-51a999051ada" />
+
+**sustainable**
+- is belangrijk 
+
+**web sustainability guidelines**
+- user experience design 
+- Web development 
+- hosting, infrastructure & systems 
+- business strategy & product management 
+
+[Websitecarbon.com](https://www.websitecarbon.com/)
+
+**ethical**
+- npm install ethics
+
+**Etical answers the questions:**
+- How to act
+- What are your values
+- What matters
+- How to balance values
+
+the web cam be harm 
+  
+<img width="516" height="323" alt="shared image (36)" src="https://github.com/user-attachments/assets/ac663188-5574-41f2-b500-2ea0f62e5205" />
+
+
+**accessibility**
+- popover/ popovertarget
+- no mouse demo’s: zo kan je zien hoe de website werkt met tab
+
+**Fun**
+- website lijken op elkaar 
+- [Squoosh.app](https://squoosh.app/)
+- [Wakdmaifondue.com](https://wakamaifondue.com/)
+
+**Ours** 
+belongs to corporations - moet anders autoritme tijdlijn 
+
+- they decide the features 
+- the spy 
+- the can force their values 
+- the remove the incessant 
+- this creates polarisation
+- needs easier ways to publish on the web 
+- publish first on your own site  
+
+
+----------------------
+
+## Sanne Peters - A kinder and gentler web
+ 
