@@ -159,3 +159,35 @@ belongs to corporations - moet anders autoritme tijdlijn
 
 ## Justus Sturkenboom - close reading four seemingly simple words 
 
+four words, four questions 
+
+
+
+**the or a**
+* the is a symbol of specific 
+* a is a symbol of the indefinite 
+* the is specifiek <const>
+* a kan alles zijn <let>
+* the is about what we know 
+* a is yet to discovered 
+
+**web**
+* language game 
+* thruth-games 
+* web build by one spider vs. www being built by billions 
+* web heeft geen midden wat een spider web wel heeft
+* webbing 
+
+**you**
+* they (alles)
+* you (wat jij wilt)
+
+**﻿want** 
+* what do we want? 
+* kijk of je het echt wil 
+* Beslis goed 
+* autthentic desire is kijken in de toekomst 
+* why kijk naar role models 
+
+**when do we want it?**
+desire = love  
