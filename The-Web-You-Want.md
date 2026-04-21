@@ -69,3 +69,19 @@ Probeer over te stappen van grote tech bedrijven <br>
 **startingpoint**
 - account [eurosky](https://eurosky.tech/)
 - [surf social](https://about.surf.social/)
+
+
+----------------------
+
+## Vasilles & Sanne
+
+**3 principes voor het web**
+
+1. The web is for everyone (build for everyone)
+2. The web is for everyone (use)
+3. The web is for everyone (dat je er iets op kan zetten en gebruiken)
+
+
+----------------------
+
+## Hidde de Vries - Five essential ingredients of a web that serves us all
