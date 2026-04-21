@@ -298,7 +298,7 @@ Mobile met data en design is lastig <br>
 
 [piccalil.li (blog)](https://piccalil.li/blog/)
 
-**Nieuwe CSS**
+**Nieuwe CSS** <br>
 <img width="400" height="500" alt="shared image (25)" src="https://github.com/user-attachments/assets/ca3011ea-a9e0-4df9-9646-1ba3274e6dec" />
 
 **@container**
