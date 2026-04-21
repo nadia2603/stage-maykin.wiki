@@ -159,8 +159,8 @@ belongs to corporations - moet anders autoritme tijdlijn
 
 ## Justus Sturkenboom - close reading four seemingly simple words 
 
-four words, four questions 
-
+four words, four questions <br>
+<img width="522" height="310" alt="shared image (38)" src="https://github.com/user-attachments/assets/3af2d9cd-72a1-421f-82bd-23658f296698" />
 
 
 **the or a**
@@ -177,10 +177,14 @@ four words, four questions
 * web build by one spider vs. www being built by billions 
 * web heeft geen midden wat een spider web wel heeft
 * webbing 
+<img width="516" height="315" alt="shared image (39)" src="https://github.com/user-attachments/assets/0e156d9f-e49c-4d79-b565-18c2da8b9c96" />
+
 
 **you**
 * they (alles)
 * you (wat jij wilt)
+<img width="520" height="302" alt="shared image (37)" src="https://github.com/user-attachments/assets/d9e072b3-22fa-4eef-a869-90165f40d0a1" />
+ 
 
 **﻿want** 
 * what do we want? 
@@ -189,5 +193,28 @@ four words, four questions
 * autthentic desire is kijken in de toekomst 
 * why kijk naar role models 
 
-**when do we want it?**
+**when do we want it?** <br>
+<img width="510" height="310" alt="shared image (41)" src="https://github.com/user-attachments/assets/f352c8ed-e12e-4cf9-b62a-ec379cce5585" />
+<br>
+<br>
 desire = love  
+<br>
+<img width="522" height="321" alt="shared image (40)" src="https://github.com/user-attachments/assets/c058e3c2-dd39-4c95-beda-b10c744846d3" />
+
+
+----------------------
+
+## Niels Leenheer 
+
+[cssdoom.wtf](https://cssdoom.wtf/)
+
+- creativity 
+- doe wat je leuk vind 
+
+<img width="504" height="355" alt="shared image (43)" src="https://github.com/user-attachments/assets/b79a062e-74ea-4eca-9e33-f7dedcadabad" />
+<img width="537" height="323" alt="shared image (46)" src="https://github.com/user-attachments/assets/7e5960f8-d505-4d58-b676-0cbf9e20881d" />
+<img width="520" height="348" alt="shared image (45)" src="https://github.com/user-attachments/assets/fde55eda-5511-4421-85ea-e2f4bbab1df9" />
+<img width="506" height="359" alt="shared image (44)" src="https://github.com/user-attachments/assets/fe46332b-b47d-4583-a2ab-1a545cfdf036" />
+
+https://github.com/user-attachments/assets/643bae0d-9b5b-4e72-8df7-0e9d4b0dd49b
+
