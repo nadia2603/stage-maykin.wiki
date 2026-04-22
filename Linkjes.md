@@ -9,6 +9,8 @@ Django
 - https://docs.djangoproject.com/en/6.0/topics/db/queries/
 - https://docs.djangoproject.com/en/6.0/topics/pagination/
 - https://docs.djangoproject.com/en/6.0/ref/paginator/
+- https://www.w3schools.com/django/django_tags_include.php
+- https://www.geeksforgeeks.org/python/include-django-template-tags
 
 Bem 
 - https://getbem.com/naming/
