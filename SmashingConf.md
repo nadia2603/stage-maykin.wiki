@@ -291,6 +291,10 @@ Meerdere items `<canvas>` <br>
 Soms blijf je ergens in zitten (rabbit hole) <br>
 Mobile met data en design is lastig <br>
 
+<img width="400" height="500" alt="shared image (14)" src="https://github.com/user-attachments/assets/b52bb3dc-944c-454a-9919-1c2da9498b77" />
+<img width="400" height="500" alt="shared image (10)" src="https://github.com/user-attachments/assets/fc6c7cdf-5e8d-483c-a860-ee4377eb9651" />
+
+
 
 ----------------------------------
 
