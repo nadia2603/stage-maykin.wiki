@@ -1,5 +1,9 @@
 # SmashingConf Amsterdam 14–15 april 2026 
 ## Day 1 
+<img width="384" height="512" alt="Image" src="https://github.com/user-attachments/assets/7d782ea9-e313-46c0-8748-0f2b8d50b34a" />
+<img width="512" height="384" alt="Image (1)" src="https://github.com/user-attachments/assets/1d0da511-c047-48a1-81c6-8e7c2adf9527" />
+
+
 ### Manual matuzović - 19.5 things you dienst know abput accessibility in html and css
 
 
