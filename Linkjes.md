@@ -21,3 +21,6 @@ gitmoji
 aria 
 - https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes 
 
+@container queries 
+- https://www.youtube.com/watch?v=DHj7JhH8ins
+
