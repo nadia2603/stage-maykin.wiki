@@ -29,7 +29,7 @@ Toont welke bestanden zijn gewijzigd, nieuw zijn of klaarstaan om gecommit te wo
 <br>
 
 
-### 4. Wijzigingen toevoegen
+### 4. Wijzigingen toevoegen en opslaan
 
 `git add <bestand>`:
 Voegt een specifiek bestand toe aan de staging area (klaar voor commit).
@@ -39,6 +39,18 @@ Voegt alle gewijzigde bestanden toe aan de staging area.
 
 `git reset HEAD <bestand>`:
 Haalt een bestand uit de staging area, zonder de wijzigingen te verwijderen.
+
+`git stash`:
+Zet wijzigingen tijdelijk opzij.
+
+`git stash pop`:
+Haalt de laatst opgeslagen stash weer terug en verwijderd hem uit de lijst.
+
+`git stash apply`:
+Hetzelfde als pop alleen blijft hier de stash in de lijst.
+
+`git stash list`: 
+Laat alle opgeslagen stashes zien.
 
 <br>
 
@@ -94,6 +106,9 @@ Verwijdert een branch.
 
 `git checkout <branch>`:
 Wisselt naar een andere branch.
+
+`git checkout -`:
+Terug naar de vorige branch waar je op zat.
 
 `git checkout -b <branch>`:
 Maakt een nieuwe branch en wisselt er direct naartoe.
