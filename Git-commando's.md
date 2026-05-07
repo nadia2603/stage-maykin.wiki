@@ -177,3 +177,48 @@ Voegt een nieuwe remote repository toe.
 
 `git remote remove <naam>`:
 Verwijdert een remote repository.
+
+<br>
+
+
+### 12. Merge & rebase (branches samenvoegen)
+
+`git merge <branch>`: 
+Voegt een andere branch samen met je huidige branch (maakt meestal een merge commit).
+
+`git rebase <branch>`: 
+Zet je commits “bovenop” een andere branch voor een schonere geschiedenis.
+
+`git rebase -i HEAD~n`: 
+Interactieve rebase (commits herschrijven, samenvoegen of aanpassen).
+
+<br>
+
+
+### 13. Bestanden verwijderen of verplaatsen
+
+`git rm <bestand>`: 
+Verwijdert een bestand uit Git én uit je project.
+
+`git rm --cached <bestand>`: 
+Verwijdert uit Git, maar laat bestand lokaal staan.
+
+`git mv <oud> <nieuw>`: 
+Hernoemt/verplaatst een bestand binnen Git.
+
+<br>
+
+
+### 14. Oplossen van conflicten
+
+`git merge --abort`: 
+Stopt een merge bij conflicten.
+
+`git rebase --abort`: 
+Stopt een rebase.
+
+`git rebase --continue`: 
+Gaat verder na conflict-oplossing.
+
+`git mergetool`: 
+Opent tool om conflicten visueel op te lossen.
