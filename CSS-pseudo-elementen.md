@@ -61,11 +61,43 @@ p::selection {
 }
 ```
 
+### 6. `::placeholder` — (input velden)
+
+Stylet de tekst in inputvelden
+
+```css
+input::placeholder {
+  color: gray;
+}
+```
 
 
+### 7. `::marker` — (lijst bolletjes / nummers)
 
+Stylet de bullets (•) en nummers (1., 2., 3.)
 
+```css
+li::marker {
+  color: red;
+  font-size: 1.2em;
+}
+```
+```html
+<ul>
+  <li>Item 1</li>
+</ul>
+```
 
+### 7. `::file-selector-button` — (file input knop)
+
+Stylet de knop van: [ Choose file ]
+
+```css
+input::file-selector-button {
+  background: blue;
+  color: white;
+}
+```
 
 
 
