@@ -99,6 +99,26 @@ input::file-selector-button {
 }
 ```
 
+### 8. `::backdrop` — (modals / popups)
+
+Stylet de popup.
+
+```css
+dialog::backdrop {
+  background: rgba(0,0,0,0.5);
+}
+```
+
+### 9. `::cue` — (video subtitles)
+
+Stylet de ondertitels in de video (``<video>`` + captions).
+
+```css
+::cue {
+  color: yellow;
+}
+```
+
 
 
 
