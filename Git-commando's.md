@@ -181,7 +181,7 @@ Verwijdert een remote repository.
 <br>
 
 
-### 12. Merge & rebase (branches samenvoegen)
+### 12. Merge, Rebase & Cherry-pick (branches samenvoegen en commits overnemen)
 
 `git merge <branch>`: 
 Voegt een andere branch samen met je huidige branch (maakt meestal een merge commit).
@@ -191,6 +191,21 @@ Zet je commits “bovenop” een andere branch voor een schonere geschiedenis.
 
 `git rebase -i HEAD~n`: 
 Interactieve rebase (commits herschrijven, samenvoegen of aanpassen).
+
+`git cherry-pick <commit>`:
+Neemt één specifieke commit over van een andere branch naar je huidige branch.
+
+`git cherry-pick --continue`:
+Gaat verder nadat merge conflicts zijn opgelost.
+
+`git cherry-pick --abort`:
+Annuleert de cherry-pick en zet alles terug naar de vorige staat.
+
+`git cherry-pick -n <commit>`:
+Voert de wijzigingen uit zonder direct een commit te maken.
+
+`git cherry-pick -x <commit>`:
+Voegt de originele commit hash toe aan het commitbericht.
 
 <br>
 
