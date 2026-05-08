@@ -154,13 +154,19 @@ Herstelt een bestand naar de laatste commit (verwijdert lokale wijzigingen).
 Zet je repository terug naar een eerdere commit.
 
 `git reset --soft <commit>`:
-Commits verdwijnen uit geschiedenis maar wijzigingen blijven in staging
+Commits verdwijnen uit geschiedenis maar wijzigingen blijven in staging.
 
 `git reset --mixed <commit>`:
-Commits verdwijnen en wijzigingen blijven in werkmap
+Commits verdwijnen en wijzigingen blijven in werkmap.
 
 `git reset --hard <commit>`:
-Alles wordt teruggezet en wijzigingen zijn helemaal weg
+Alles wordt teruggezet en wijzigingen zijn helemaal weg.
+
+`git restore <bestand>`:
+Herstelt een bestand naar de laatste commit en maakt lokale wijzigingen ongedaan.
+
+`git restore --staged <bestand>`:
+Haalt een bestand uit staging (maar behoudt de wijzigingen).
 
 <br>
 
