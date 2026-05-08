@@ -136,6 +136,9 @@ Toont details van een specifieke commit.
 `git diff`
 Laat zien wat er veranderd is in bestanden sinds de laatste commit.
 
+`git blame <bestand>`:
+Laat per regel zien wie de laatste wijziging heeft gedaan en in welke commit.
+
 <br>
 
 
@@ -146,6 +149,18 @@ Maakt een nieuwe commit die een eerdere commit ongedaan maakt (veilig voor remot
 
 `git checkout -- <bestand>`:
 Herstelt een bestand naar de laatste commit (verwijdert lokale wijzigingen).
+
+`git reset <commit>`:
+Zet je repository terug naar een eerdere commit.
+
+`git reset --soft <commit>`:
+Commits verdwijnen uit geschiedenis maar wijzigingen blijven in staging
+
+`git reset --mixed <commit>`:
+Commits verdwijnen en wijzigingen blijven in werkmap
+
+`git reset --hard <commit>`:
+Alles wordt teruggezet en wijzigingen zijn helemaal weg
 
 <br>
 
