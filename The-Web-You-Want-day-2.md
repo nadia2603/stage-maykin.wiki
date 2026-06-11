@@ -40,8 +40,8 @@ PE
 
 Als je bij de details Details name <br>
 <br>
-<img width="398" height="589" alt="Image" src="https://github.com/user-attachments/assets/7773426c-b674-4edf-aafe-70abcab4e1d8" />
-<img width="342" height="583" alt="Image (1)" src="https://github.com/user-attachments/assets/c6fb9be8-c7b9-4b01-99e7-f996931bf315" />
+<img width="398" height="489" alt="Image" src="https://github.com/user-attachments/assets/7773426c-b674-4edf-aafe-70abcab4e1d8" />
+<img width="342" height="483" alt="Image (1)" src="https://github.com/user-attachments/assets/c6fb9be8-c7b9-4b01-99e7-f996931bf315" />
 
 
 ## Sara Joy
@@ -59,6 +59,3 @@ Sophie Kroonin
 - builing websites like it's 1995...in 2022
 
 alt text selfie 
-
-
-## Johannes Odland
