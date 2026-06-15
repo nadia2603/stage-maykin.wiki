@@ -24,3 +24,10 @@ aria
 @container queries 
 - https://www.youtube.com/watch?v=DHj7JhH8ins
 
+toggle
+- https://alvaromontoro.com/blog/68017/creating-a-css-only-toggle-switch
+
+papier 
+- https://static.tumblr.com/maopbtg/E9Bmgtoht/lines.png
+- https://static.tumblr.com/maopbtg/nBUmgtogx/paper.png 
+
