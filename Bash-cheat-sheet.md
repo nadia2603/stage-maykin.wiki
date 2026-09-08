@@ -2,6 +2,7 @@ linkjes
 - https://linuxize.com/cheatsheet/bash/
 - https://linuxstans.com/bash-cheat-sheet/
 - https://linuxbasecamp.com/cheat-sheets/bash
+- https://www.w3schools.com/bash/bash_commands.php
 
 
 ### 1. Navigating the file system 
