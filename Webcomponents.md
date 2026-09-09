@@ -84,8 +84,63 @@ Je kan dan verschillende dingen maken hier is het bijvoorbeeld cards
 ### Shadow DOM
 Een handleiding die de basisprincipes van Shadow DOM behandelt en laat zien hoe je een Shadow DOM aan een element koppelt, elementen aan de Shadow DOM-structuur toevoegt, deze stylet en meer.
 
+**Zonder shadow DOM**
+```
+Website
+│
+├── Header
+├── Menu
+├── User Card
+├── Footer
+│
+└── Alle CSS kan elkaar beïnvloeden 
+```
+
+Met schadow DOM
+```
+Website
+│
+├── Header
+├── Menu
+│
+├── <user-card>
+│      │
+│      └── Shadow DOM
+│           ├── HTML
+│           └── CSS
+│
+└── Footer
+```
+
+De HTML en CSS binnen je component zijn daardoor veel beter geïsoleerd van de rest van de pagina. Shadow DOM is juist bedoeld om onderdelen van een element af te schermen en stijl- of ID-conflicten te verminderen.
+
+**ShadowRoot:** Vertegenwoordigt het rootknooppunt van een schaduw-DOM-subboom.
+
+**ShadowRoot.customElementRegistry:** De waarde CustomElementRegistry die is gekoppeld aan de shadow root. Deze kan worden ingesteld via de customElementRegistryoptie van Element.attachShadow(), of later met behulp van CustomElementRegistry.initialize().
+
+**Element uitbreidingen** <br>
+Uitbreidingen op de Elementinterface met betrekking tot shadow DOM:
+
+- Deze **Element.attachShadow()** methode koppelt een schaduw-DOM-structuur aan het opgegeven element.
+- De **Element.shadowRoot** eigenschap retourneert de shadow root die aan het opgegeven element is gekoppeld, of null nullals er geen shadow root is gekoppeld.
+
+**Relevante Node aanvullingen** <br>
+Aanvullingen op de Nodeinterface met betrekking tot Shadow DOM:
+
+- De **Node.getRootNode()** methode retourneert de root van het contextobject, die optioneel de shadow root kan bevatten als deze beschikbaar is.
+- De **Node.isConnected** eigenschap retourneert een boolean die aangeeft of het knooppunt al dan niet (direct of indirect) verbonden is met het contextobject, bijvoorbeeld het Document object in het geval van de normale DOM, of het ShadowRoot in het geval van een shadow DOM.
+
+**Event uitbreidingen** <br>
+Uitbreidingen op de Eventinterface met betrekking tot shadow DOM:
+
+**Event.composed** : Geeft aan true of de gebeurtenis zich over de grens van de shadow DOM naar de standaard DOM zal verspreiden, anders niet false.
+
+Event.composedPath : Retourneert het pad van de gebeurtenis (objecten waarop luisteraars worden aangeroepen). Dit omvat geen knooppunten in schaduwbomen als de schaduwwortel is aangemaakt met de ShadowRoot.mode optie 'gesloten'.
+
 ### Templates/Slots
 Een handleiding die laat zien hoe je een herbruikbare HTML-structuur definieert met behulp van `<div> ``<template>` en `<slot>``<div>`-elementen, en hoe je die structuur vervolgens in je webcomponenten kunt gebruiken.
+
+
 
 
 
