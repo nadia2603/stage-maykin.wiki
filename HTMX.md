@@ -1,3 +1,5 @@
+https://htmx.org/docs/
+
 Install npm <br>
 `npm install htmx.org@2.0.10`
 
@@ -114,4 +116,95 @@ Elke 2 seconden wordt een GET-verzoek naar /news verzonden en het antwoord in de
 Als het /messageseindpunt steeds een op deze manier opgemaakte div retourneert, zal het elke seconde de URL blijven "opvragen".
 
 Load polling kan nuttig zijn in situaties waarin een polling een eindpunt heeft, bijvoorbeeld wanneer je een voortgangsbalk aan de gebruiker toont.
+
+### Indicatoren 
+
+Wanneer een AJAX-verzoek wordt verzonden, is het vaak handig om de gebruiker te laten weten dat er iets gebeurt, aangezien de browser geen feedback geeft. Dit kun je in HTMLX bereiken door gebruik te maken van `htmx-indicator` een class.
+
+De `htmx-indicator` klasse is zo gedefinieerd dat de transparantie van elk element met deze class standaard 0 is, waardoor het onzichtbaar maar wel aanwezig is in de DOM.
+
+Hij zorgt ervoor dat die de transparantie van 1 krijgt.
+
+```HTML
+<button hx-get="/click">
+    Click Me!
+    <img class="htmx-indicator" src="/spinner.gif" alt="Loading...">
+</button>
+```
+
+Als je wilt dat het antwoord in een ander element wordt geladen dan het element dat het verzoek heeft gedaan, kun je het `hx-target` attribuut gebruiken, dat een CSS-selector accepteert.
+
+```HTML
+<input type="text" name="q"
+    hx-get="/trigger_delay"
+    hx-trigger="keyup delay:500ms changed"
+    hx-target="#search-results"
+    placeholder="Search...">
+<div id="search-results"></div>
+```
+
+**Uitgebreide CSS-selectors**
+
+`hx-target` en de meeste attributen die een CSS-selector accepteren, ondersteunen een "uitgebreide" CSS-syntaxis:
+
+- `this`: Je kunt het trefwoord gebruiken , dat aangeeft dat het element waarop het `hx-target` attribuut zich bevindt, het doel is.
+
+- De `closest <CSS selector>`: syntax zoekt het dichtstbijzijnde voorouderelement of het element zelf dat overeenkomt met de opgegeven CSS-selector. (bijvoorbeeld: hiermee `closest tr` wordt de dichtstbijzijnde tabelrij ten opzichte van het element geselecteerd)
+
+- Deze `next <CSS selector>`: syntax zoekt het volgende element in de DOM dat overeenkomt met de opgegeven CSS-selector.
+
+- De `previous <CSS selector>`: syntax zoekt het vorige element in de DOM dat overeenkomt met de opgegeven CSS-selector.
+
+- `find <CSS selector>`: Hiermee wordt het eerste onderliggende element gevonden dat overeenkomt met de opgegeven CSS-selector. (Bijvoorbeeld: hiermee `find tr` wordt de eerste onderliggende rij van het element geselecteerd.)
+
+
+htmx biedt verschillende manieren om de geretourneerde HTML in de DOM te vervangen. Standaard vervangt de inhoud de innerHTMLvan het doelelement. Je kunt dit aanpassen door het attribuut `hx-swap` te gebruiken met een van de volgende waarden:
+
+- `innerHTML`: Standaard wordt de inhoud in het doelelement geplaatst.
+- `outerHTML`: vervangt het volledige doelelement door de geretourneerde inhoud
+- `afterbegin`: plaatst de inhoud vóór het eerste kindelement binnen het doel.
+- `beforebegin`: plaatst de inhoud vóór het doel in het ouderelement van het doel.
+- `beforeend`: Voegt de inhoud toe na het laatste kindelement binnen het doel.
+- `afterend`: Voegt de inhoud toe na het doel in het ouderelement van het doel.
+- `delete`: verwijdert het doelelement ongeacht het antwoord
+- `none`: Voegt geen inhoud uit het antwoord toe ( Out of Band Swaps en antwoordheaders worden nog steeds verwerkt).
+
+Het `hx-swap` attribuut biedt veel opties om het verwisselgedrag van htmx aan te passen. Standaard vervangt htmx bijvoorbeeld de titel van een titel-tag die ergens in de nieuwe inhoud wordt gevonden. Je kunt dit gedrag uitschakelen door de `ignoreTitle` modifier op `true` in te stellen.
+
+```HTML
+<button hx-post="/like" hx-swap="outerHTML ignoreTitle:true">Like</button>
+```
+
+De volgende modifiers `hx-swap` zijn beschikbaar:
+
+
+- `transition`: `true` of `false`, of de view transition API voor deze omwisseling gebruikt moet worden.
+- `swap`: De wisseltijd die moet worden gebruikt (bijv. 100ms) tussen het moment dat de oude inhoud wordt gewist en de nieuwe inhoud wordt ingevoegd.
+- `settle `: De instel vertraging die moet worden gebruikt (bijv. 100ms) tussen het moment dat nieuwe inhoud wordt ingevoegd en het moment dat deze is ingesteld.
+- `ignoreTitle`: Indien ingesteld op `true`, wordt elke titel die in de nieuwe inhoud wordt gevonden genegeerd en wordt de document titel niet bijgewerkt.
+- `scroll`: `top` of `bottom`, zal het doelelement naar boven of naar beneden scrollen.
+- `show`: `top` of `bottom`, zal de boven- of onderkant van het doelelement in beeld scrollen.
+
+Vaak wil je de verzoeken van twee elementen coördineren. Je wilt bijvoorbeeld dat een verzoek van het ene element voorrang krijgt op een verzoek van een ander element, of dat het wacht totdat het verzoek van het andere element is afgerond.
+htmx biedt een `hx-sync` attribuut waarmee je dit kunt bereiken.
+
+```HTML
+<form hx-post="/store">
+    <input id="title" name="title" type="text"
+        hx-post="/validate"
+        hx-trigger="change"
+        hx-sync="closest form:abort">
+    <button type="submit">Submit</button>
+</form>
+```
+Door de invoer te controleren `hx-sync="closest form:abort`, worden verzoeken op het formulier in de gaten gehouden en wordt het verzoek van de invoer afgebroken als er een formulierverzoek aanwezig is of start terwijl het invoerverzoek nog loopt.
+
+Vaak wilt u een actie bevestigen voordat u een verzoek indient. htmx ondersteunt het `hx-confirm `attribuut waarmee u een actie kunt bevestigen met behulp van een eenvoudig JavaScript-dialoogvenster:
+
+```HTML
+<button hx-delete="/account" hx-confirm="Are you sure you wish to delete your account?">
+    Delete My Account
+</button>
+```
+
 
