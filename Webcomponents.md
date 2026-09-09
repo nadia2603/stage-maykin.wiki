@@ -133,11 +133,11 @@ Aanvullingen op de Nodeinterface met betrekking tot Shadow DOM:
 **Event uitbreidingen** <br>
 Uitbreidingen op de Eventinterface met betrekking tot shadow DOM:
 
-**Event.composed** : Geeft aan true of de gebeurtenis zich over de grens van de shadow DOM naar de standaard DOM zal verspreiden, anders niet false.
+- **Event.composed** : Geeft aan true of de gebeurtenis zich over de grens van de shadow DOM naar de standaard DOM zal verspreiden, anders niet false.
 
-Event.composedPath : Retourneert het pad van de gebeurtenis (objecten waarop luisteraars worden aangeroepen). Dit omvat geen knooppunten in schaduwbomen als de schaduwwortel is aangemaakt met de ShadowRoot.mode optie 'gesloten'.
+- **Event.composedPath** : Retourneert het pad van de gebeurtenis (objecten waarop luisteraars worden aangeroepen). Dit omvat geen knooppunten in schaduwbomen als de schaduwwortel is aangemaakt met de ShadowRoot.mode optie 'gesloten'.
 
-### Templates/Slots
+### Templates/Slots (HTML symbolen)
 Een handleiding die laat zien hoe je een herbruikbare HTML-structuur definieert met behulp van `<div> ``<template>` en `<slot>``<div>`-elementen, en hoe je die structuur vervolgens in je webcomponenten kunt gebruiken.
 
 
