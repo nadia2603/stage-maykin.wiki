@@ -1,6 +1,6 @@
 https://jonas.github.io/tig/doc/manual.html
 
-terminal | wat het doet/wat je te zien krijgt
+terminal/key | Actie
 -- | --
 tig | Laat een overzicht zien van commits en op welke branch ze vandaan komen.
 m | Schakel terug naar de hoofdweergave.
