@@ -1,7 +1,8 @@
+### merge conflict
 <img width="920" height="790" alt=" rebase" src="https://github.com/user-attachments/assets/b55d7e1b-b308-4020-b1b2-dd9287f62cd4" />
 
 
-Als je je branch moet updaten
+### Als je je branch moet updaten
 1. `git checkout branch `
 2. `tig` 
 3. `git fetch (als het niet gelijk is)`
