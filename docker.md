@@ -1,7 +1,10 @@
 ### Opstarten 
 
 `./bin/stack.sh up` <br>
-eventueel met `--logs` erachter
+eventueel met `--logs` erachter <br>
+
+Of <br>
+`bin/stack.sh up --localhost`
 
 ### Afsluiten 
 eerst `CTRL+C` <br>
