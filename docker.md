@@ -6,3 +6,7 @@ eventueel met `--logs` erachter
 ### Afsluiten 
 eerst `CTRL+C` <br>
 daarna `./bin/stack.sh down`
+
+
+### Inloggen local host
+`testuser` / `testuser` voor een BSN gebruiker, `admin`/`admin` om bij de admin te kunnen
