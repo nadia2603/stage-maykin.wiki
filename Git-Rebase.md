@@ -12,3 +12,13 @@
 7. `git show HEAD`
 8. `git show origin/branch`
 9. `git push --force-with-lease origin HEAD`
+
+
+### Commit squash 
+1. `git rebase -i origin/develop`
+2. Vim 
+3. i
+4. pick naar fixup (f)
+5. esc
+6. :wq
+7. `git push --force-with-lease origin HEAD`
