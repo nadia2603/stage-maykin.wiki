@@ -22,3 +22,13 @@
 5. esc
 6. :wq
 7. `git push --force-with-lease origin HEAD`
+
+
+### Needs Backport
+1. `git checkout stable/2.4.x`
+2. `git checkout -b backport-pull request nummer-titel/beschrijving`
+3. `git cherry-pick commits SHA (eigen nummer van commit)` als die het niet doet nadat je rebase heb gedaan moet je in develop in de commits de goede SHA zoeken 
+4. `git push origin HEAD`
+5. `git commit --amend` kan alleen als je maar 1 comment heb ander `git rebase`
+6. bij de commit twee regels eronder `Backport-Of: #pull request zonder de backport`
+7. je kan de commit zien door `tig` of `git show HEAD` 
