@@ -32,3 +32,4 @@
 5. `git commit --amend` kan alleen als je maar 1 comment heb ander `git rebase`
 6. bij de commit twee regels eronder `Backport-Of: #pull request zonder de backport`
 7. je kan de commit zien door `tig` of `git show HEAD` 
+8. `git push --force-with-lease origin HEAD`
