@@ -3,6 +3,7 @@
 1. `git checkout develop` <br>
 2. `git checkout -b ticketnummer-beschrijving` <br>
 3. tussendoor `uv pip install -r requirements/dev.txt` om bij te blijven
+4. `source env/bin/activate` om in de env te komen
 
 **commit** <br>
 
