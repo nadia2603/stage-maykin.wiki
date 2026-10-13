@@ -8,6 +8,9 @@ Zelfde als in GitHub Desktop: je slaat wijzigingen op in de lokale repository me
 `git commit --amend`:
 Past de laatste commit aan (bijvoorbeeld om een fout in het bericht of vergeten wijzigingen toe te voegen).
 
+`git reset HEAD~`:
+Verwijderd de laatste commit en zet die weer terug
+
 <br>
 
 
