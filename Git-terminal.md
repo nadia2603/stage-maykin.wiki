@@ -21,3 +21,18 @@
 14. pull request op draft zetten <br>
 15. nog niemand als reviewer zetten pas als de checks goed zijn <br>
 16. pull request uit draft halen
+
+
+------------------
+
+Om bij te blijven met de commits en je zit op een branch waar de commits niet goed staan met wat er op github staat en local op je laptop dan moet je eerst `git pull` en als dat niet werkt `git reset --hard origin/brach naam`
+
+
+------------------
+
+Als je per ongeluk iets heb gecommit wat niet moest en je heb nog verder niks in dat bestand veranderd.
+1. Zorg dat je lokaal in op de branch zit waar je de commit heb gemaakt
+2. `git checkout origin/develop -- src/open_inwoner/path van het bestand`
+3. `git add .`
+4. `git commit --amend --no-edit`
+5. `git push --force-with-lease origin HEAD`
