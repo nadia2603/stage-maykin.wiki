@@ -36,3 +36,7 @@ Als je per ongeluk iets heb gecommit wat niet moest en je heb nog verder niks in
 3. `git add .`
 4. `git commit --amend --no-edit`
 5. `git push --force-with-lease origin HEAD`
+
+
+-------------------
+Om migrations op te halen:`python manage.py migrate`
