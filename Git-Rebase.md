@@ -33,3 +33,10 @@
 6. bij de commit twee regels eronder `Backport-Of: #pull request zonder de backport`
 7. je kan de commit zien door `tig` of `git show HEAD` 
 8. `git push --force-with-lease origin HEAD`
+
+
+### commit weghalen bij PR
+1. `git rebase -i origin/develop`
+2. Vim
+3. bij de commit/commits die je wilt weghalen moet je `pick` veranderen naar `drop`
+4. `git push --force-with-lease origin HEAD`
