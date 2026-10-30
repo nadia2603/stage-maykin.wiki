@@ -40,3 +40,7 @@ Als je per ongeluk iets heb gecommit wat niet moest en je heb nog verder niks in
 
 -------------------
 Om migrations op te halen:`python manage.py migrate` of `python src/manage.py migrate`
+
+-------------------
+
+Om te zien of de test/code goed is kan je `npm run test:vitest` doen. Zo zie je of de tests slagen of falen. Als er een test faalt laat die zien welke het is. 
