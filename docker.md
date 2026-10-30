@@ -18,3 +18,10 @@ daarna `./bin/stack.sh down`
 
 ### Inloggen local host
 `testuser` / `testuser` voor een BSN gebruiker, `admin`/`admin` om bij de admin te kunnen
+
+
+### Om van `./bin/stack.sh up--localhost` naar `./bin/stack.sh up` te gaan en andersom 
+1. `bin/stack.sh down`
+2. `python src/manage.py collectstatic`
+3. `./bin/stack.sh reset-config --localhost` of `./bin/stack.sh reset-config`
+4. `./bin/stac.sh up --localhost` of `./bin/stac.sh up`
