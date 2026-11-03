@@ -59,3 +59,12 @@ Om op de open inwoner test server anders in te loggen dan maykin.
 - https://developers.kvk.nl/documentation/testing#testdata
 
 Om in te loggen met rechtspersoon/vestiging 
+
+
+***
+
+Als een package te nieuw is door `min-release-age=2`
+
+**Voorbeeld 1 van de 2 doen allebei hetzelfde**
+- `npm install @‌open-inwoner/design-tokens@0.0.34 --min-release-age=0`
+- `npm_config_min_release_age=0 npm install @‌open-inwoner/design-tokens@0.0.34` 
