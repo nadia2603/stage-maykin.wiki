@@ -1,6 +1,6 @@
 **branch** <br>
 
-1. `git checkout develop` <br>
+1. `git checkout main` <br>
 2. `git checkout -b ticketnummer-beschrijving` <br>
 3. tussendoor `uv pip install -r requirements/dev.txt` om bij te blijven
 4. `source env/bin/activate` om in de env te komen
@@ -35,7 +35,7 @@ Om bij te blijven met de commits en je zit op een branch waar de commits niet go
 
 Als je per ongeluk iets heb gecommit wat niet moest en je heb nog verder niks in dat bestand veranderd.
 1. Zorg dat je lokaal in op de branch zit waar je de commit heb gemaakt
-2. `git checkout origin/develop -- src/open_inwoner/path van het bestand`
+2. `git checkout origin/main -- src/open_inwoner/path van het bestand`
 3. `git add .`
 4. `git commit --amend --no-edit`
 5. `git push --force-with-lease origin HEAD`
