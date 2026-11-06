@@ -74,3 +74,10 @@ Als een package te nieuw is door `min-release-age=2`
 
 Als ik achter loop met een branch op mijn laptop als het de main is <br>
 `git reset --hard origin/main`
+
+
+***
+
+Na een git pull of branchwissel waarin frontend-bestanden zijn veranderd
+- `npm ci` 
+- `npm run build`
