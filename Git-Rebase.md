@@ -35,8 +35,14 @@
 8. `git push --force-with-lease origin HEAD`
 
 
-### commit weghalen bij PR
+### Commit weghalen bij PR
 1. `git rebase -i origin/main`
 2. Vim
 3. bij de commit/commits die je wilt weghalen moet je `pick` veranderen naar `drop`
 4. `git push --force-with-lease origin HEAD`
+
+
+### Volgorde commits wijzigen 
+1. shift v (selecteert de regel)
+2. x (knipt de regel)
+3. hoofdletter P (plank de regel)
