@@ -81,3 +81,9 @@ Als ik achter loop met een branch op mijn laptop als het de main is <br>
 Na een git pull of branchwissel waarin frontend-bestanden zijn veranderd
 - `npm ci` 
 - `npm run build`
+
+
+***
+
+towncrier - https://github.com/maykinmedia/open-inwoner/blob/main/CONTRIBUTING.md#updating-the-changelog <br>
+Dit moet als je een PR wil maken. Dit is voor documentatie. 
