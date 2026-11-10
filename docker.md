@@ -18,9 +18,9 @@ daarna `./bin/stack.sh down`
 
 ### Inloggen local host
 `testuser` / `testuser` voor een BSN gebruiker (bsn 111222333) <br> 
-`admin`/`admin` om bij de admin te kunnen (kvk 68750110) <br>
+`admin`/`admin` om bij de admin te kunnen <br>
 `eherkenning-rechtpersoon` / `eherkenning-rechtpersoon` (kvk 68750110) <br>
-`eherkenning-verstiging` / `eherkenning-verstiging` 
+`eherkenning-verstiging` / `eherkenning-verstiging` (kvk 68750110)
 
 
 
