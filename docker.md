@@ -28,4 +28,4 @@ daarna `./bin/stack.sh down`
 1. `bin/stack.sh down`
 2. `python src/manage.py collectstatic`
 3. `./bin/stack.sh reset-config --localhost` of `./bin/stack.sh reset-config`
-4. `./bin/stac.sh up --localhost` of `./bin/stac.sh up`
+4. `./bin/stack.sh up --localhost` of `./bin/stack.sh up`
