@@ -87,3 +87,20 @@ Na een git pull of branchwissel waarin frontend-bestanden zijn veranderd
 
 towncrier - https://github.com/maykinmedia/open-inwoner/blob/main/CONTRIBUTING.md#updating-the-changelog <br>
 Dit moet als je een PR wil maken. Dit is voor documentatie. 
+
+
+***
+
+Als ik een commit heb gemaakt en dan git push doe en ik krijg deze error:
+```bash
+To github.com:account/repo.git
+ ! [rejected]            Branch -> branch (non-fast-forward)
+error: failed to push some refs to 'github.com:maykinmedia/open-inwoner.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
+
+Dan moet je goed kijken of niemand iets heeft veranderd als niemand iets heeft veranderd dan kan je `git push --force origin HEAD` doen
+
