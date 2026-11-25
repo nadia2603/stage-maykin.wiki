@@ -25,7 +25,7 @@
 
 
 ### Needs Backport
-1. `git checkout stable/2.4.x`
+1. `git checkout stable/2.4.x` en `git checkout stable/2.5.x`
 2. `git checkout -b backport-pull request nummer-titel/beschrijving`
 3. `git cherry-pick commits SHA (eigen nummer van commit)` als die het niet doet nadat je rebase heb gedaan moet je in main in de commits de goede SHA zoeken 
 4. `git push origin HEAD`
