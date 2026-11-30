@@ -104,3 +104,12 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 
 Dan moet je goed kijken of niemand iets heeft veranderd als niemand iets heeft veranderd dan kan je `git push --force origin HEAD` doen
 
+
+
+***
+
+
+Versie verhogen design tokens package
+1. verander handmatig in de package.json de version
+2. doe in de terminal `npm install --package-lock-only` dan veranderd de version in de package-lock.json
+
