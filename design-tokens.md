@@ -1,3 +1,4 @@
+### Design Tokens
 1. Ga naar de design tokens package 
 2. Maak een nieuw bestand aan of niet. Ligt eraan wat je moet gaan doen. Als je een nieuw bestand aanmaakt goed kijken waar die moet. 
 3. Zet de design tokens erin. 
@@ -7,7 +8,7 @@
 7. Maak een pull request 
 
 
-Als je een nieuw NLDS gebruikt  
+### Open Inwoner   
 1. Maakt een .tsx, stories.tsx, spec.tsx, contants.ts en een inde.ts. Er kan ook een .....-factory.ts en een scss bestand erbij komen. 
 2. Maakt het component.
 3. Doe de styling in de app.scss in de openinwoner-theme class. 
